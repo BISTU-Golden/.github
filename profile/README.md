@@ -30,3 +30,13 @@ Robot control · Motion retargeting · Engineering toolchain
 
 强化学习
 Reinforcement Learning
+
+**段孔嘉 · Duan Kongjia**
+
+赛队运营与管理
+Team Operations & Management
+
+**徐顺宇 · Xu Shunyu**
+
+柔性夹爪与柔顺控制
+Compliant Grippers & Compliance Control
