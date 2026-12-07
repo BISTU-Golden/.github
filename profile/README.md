@@ -40,3 +40,8 @@ Team Operations & Management
 
 柔性夹爪与柔顺控制
 Compliant Grippers & Compliance Control
+
+**[dmydmy9](https://github.com/dmydmy9)**
+
+模型训练与可复现评测 · 视觉分类
+Model training & reproducible evaluation · Visual classification
